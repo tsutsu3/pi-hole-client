@@ -88,7 +88,7 @@ jobs:
         path: shards
 
     - name: Install lcov (use cache)
-      uses: awalsh128/cache-apt-pkgs-action@v1
+      uses: awalsh128/cache-apt-pkgs-action@v2
       with:
         packages: lcov
         version: 1.0
