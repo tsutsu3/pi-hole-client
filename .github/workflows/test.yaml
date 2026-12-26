@@ -88,7 +88,7 @@ jobs:
         path: shards
 
     - name: Install lcov (use cache)
-      uses: awalsh128/cache-apt-pkgs-action@v1
+      uses: awalsh128/cache-apt-pkgs-action@v2
       with:
         packages: lcov
         version: 1.0
@@ -243,7 +243,7 @@ jobs:
       #     path: coverage
 
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
